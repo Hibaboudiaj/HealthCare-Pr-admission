@@ -114,21 +114,21 @@ function deleteItem(index) {
 // hna kandiro call l function dyal afficher , bach nchofo table lmera lowla be3d mandiro run l project dyalna !!
 Afficher();
 
-const arr = [
-  {
-    name: "hiba",
-    age: 20,
-  },
-  {
-    name: "malak",
-    age: 18,
-  },
-  {
-    name: "imane",
-    age: 21,
-  },
-];
-for (let i = 0; i < arr.length; i++) {
-  const element = arr[i].name;
-  console.log(element); // hiba ;
-}
+// const arr = [
+//   {
+//     name: "hiba",
+//     age: 20,
+//   },
+//   {
+//     name: "malak",
+//     age: 18,
+//   },
+//   {
+//     name: "imane",
+//     age: 21,
+//   },
+// ];
+// for (let i = 0; i < arr.length; i++) {
+//   const element = arr[i].name;
+//   console.log(element); // hiba ;
+// }
